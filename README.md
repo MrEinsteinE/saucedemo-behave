@@ -1,7 +1,7 @@
 # saucedemo-behave
 
-![BDD Tests](https://github.com/YOUR_GITHUB_USERNAME/saucedemo-behave/actions/workflows/bdd.yml/badge.svg)
-<!-- ^ replace YOUR_GITHUB_USERNAME after pushing to GitHub -->
+![BDD Tests](https://github.com/MrEinsteinE/saucedemo-behave/actions/workflows/bdd.yml/badge.svg)
+<!-- ^ replace MrEinsteinE after pushing to GitHub -->
 
 A Python BDD test-automation framework for [saucedemo.com](https://www.saucedemo.com)
 built with **behave** (Gherkin) and **Selenium 4**, structured around the
@@ -63,7 +63,7 @@ Prerequisites: Python 3.10+ and Google Chrome (Selenium Manager downloads
 the matching chromedriver automatically — no manual driver setup).
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/saucedemo-behave.git
+git clone https://github.com/MrEinsteinE/saucedemo-behave.git
 cd saucedemo-behave
 python -m pip install -r requirements.txt
 
