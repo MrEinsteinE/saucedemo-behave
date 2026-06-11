@@ -1,0 +1,17 @@
+# Test output
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment / IDE
+.env
+.idea/
+.vscode/
